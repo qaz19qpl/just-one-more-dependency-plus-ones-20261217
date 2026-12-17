@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I need just one more dependency\u2014an auditor for the 214 strangers "
-    "my 'zero-dependency' helper smuggled in as transitive plus-ones."
+    "Just one more dependency: an auditor for the 214 strangers my "
+    "'zero-dependency' helper smuggled in as transitive plus-ones."
 )
 
 
